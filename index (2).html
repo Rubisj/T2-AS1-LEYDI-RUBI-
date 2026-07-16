@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SonoRitmo — El lenguaje universal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#inicio" class="logo">Sono<span>Ritmo</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#inicio">Inicio</a>
+      <a href="#instrumentos">Instrumentos</a>
+      <a href="#generos">Géneros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="inicio">
+    <img src="Fondo1.jpeg" alt="Imagen musical de fondo" class="hero-img">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Un recorrido sonoro</p>
+      <h1>La música habla<br>donde las palabras<br>no llegan</h1>
+      <p class="hero-text">Cuatro instrumentos, cuatro formas distintas de contar una historia sin decir una sola palabra.</p>
+
+      <div class="player">
+        <button class="play-btn" id="playBtn" aria-pressed="false">
+          <span class="play-icon" id="playIcon">▶</span>
+          <span id="playLabel">Escuchar el pulso</span>
+        </button>
+        <div class="equalizer" id="equalizer">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro">
+    <p class="section-eyebrow">01 — Sobre este sitio</p>
+    <h2>Cada instrumento tiene su propio timbre de voz</h2>
+    <p>Esta página reúne cuatro instrumentos y una pequeña reflexión sobre lo que cada uno representa dentro
+    de la música. Toca cualquier fotografía de la galería para descubrir un dato curioso sobre el instrumento.</p>
+  </section>
+
+  <section class="gallery" id="instrumentos">
+    <p class="section-eyebrow">02 — Galería</p>
+    <h2>Instrumentos que hablan</h2>
+
+    <div class="grid">
+      <button class="card" data-title="Batería" data-fact="El primer set de batería moderno, tal como lo conocemos, surgió a inicios del siglo XX cuando los bateristas empezaron a combinar bombo, caja y platillos que antes tocaban músicos distintos en una sola persona.">
+        <img src="bateria.jpeg" alt="Caja de batería con un libro abierto encima, bajo luces cálidas">
+        <span class="card-label">Batería</span>
+      </button>
+
+      <button class="card" data-title="Guitarra acústica" data-fact="La forma en '8' de la guitarra acústica no es solo estética: cada curva y la relación entre la caja y el mástil afectan directamente cómo resuena y se proyecta el sonido.">
+        <img src="guitarra.jpeg" alt="Guitarra acústica apoyada en una cerca al atardecer, en un campo dorado">
+        <span class="card-label">Guitarra</span>
+      </button>
+
+      <button class="card" data-title="Piano" data-fact="Un piano de cola estándar tiene 88 teclas y más de 200 cuerdas en su interior, algunas de las graves llegan a medir más de dos metros de longitud.">
+        <img src="piano.jpeg" alt="Primer plano de las teclas de un piano de cola">
+        <span class="card-label">Piano</span>
+      </button>
+
+      <button class="card" data-title="Trompeta" data-fact="La trompeta es uno de los instrumentos más antiguos de la historia: versiones muy primitivas de tubos metálicos usados para producir sonido datan de más de 3000 años atrás.">
+        <img src="trompeta.jpeg" alt="Trompeta de bronce apoyada sobre una partitura">
+        <span class="card-label">Trompeta</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="genres" id="generos">
+    <p class="section-eyebrow">03 — Géneros</p>
+    <h2>Distintos caminos, un mismo lenguaje</h2>
+    <p class="genres-intro">Elige un género para cambiar el tono de la página y leer una breve descripción.</p>
+
+    <div class="genre-buttons" id="genreButtons">
+      <button class="genre-btn active" data-genre="jazz" data-color="#c98a3a" data-desc="Nacido en Nueva Orleans a finales del siglo XIX, el jazz se construye sobre la improvisación: cada intérprete conversa con los demás en tiempo real.">Jazz</button>
+      <button class="genre-btn" data-genre="rock" data-color="#a3384a" data-desc="Surgido en los años 50 a partir del blues y el country, el rock trajo consigo la guitarra eléctrica como protagonista y una actitud de ruptura.">Rock</button>
+      <button class="genre-btn" data-genre="clasica" data-color="#4a6b8a" data-desc="La música clásica occidental se desarrolló durante siglos en cortes e iglesias europeas, dando forma a la orquesta y la notación musical que usamos hoy.">Clásica</button>
+      <button class="genre-btn" data-genre="blues" data-color="#5c6b3f" data-desc="El blues nació entre las comunidades afroamericanas del sur de Estados Unidos y sentó las bases armónicas de casi toda la música popular posterior.">Blues</button>
+    </div>
+
+    <div class="genre-display" id="genreDisplay">
+      <p id="genreDesc">Nacido en Nueva Orleans a finales del siglo XIX, el jazz se construye sobre la improvisación: cada intérprete conversa con los demás en tiempo real.</p>
+    </div>
+    <form class="genre-form" id="genreForm">
+      <h3>Agrega un nuevo género</h3>
+      <p>Comparte un género musical y una breve descripción.</p>
+      <label for="genreName">Nombre del género</label>
+      <input id="genreName" name="genreName" type="text" maxlength="30" placeholder="Ej. Salsa" required>
+      <label for="genreDescription">Descripción</label>
+      <textarea id="genreDescription" name="genreDescription" rows="4" maxlength="300" placeholder="Escribe una breve descripción..." required></textarea>
+      <button type="submit" class="genre-submit">Agregar género</button>
+      <p class="form-message" id="formMessage" aria-live="polite"></p>
+    </form>
+  </section>
+
+</main>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Cerrar">✕</button>
+    <p class="modal-eyebrow">Dato curioso</p>
+    <h3 id="modalTitle"></h3>
+    <p id="modalFact"></p>
+  </div>
+</div>
+
+<footer class="footer" id="contacto">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <p class="logo footer-logo">Sono<span>Ritmo</span></p>
+      <p>Un proyecto académico sobre música, 
+        AS1 - Desarrollo de una web con HTML, CSS, JS</p>
+    </div>
+
+    <div class="footer-info">
+      <p><strong>Nombre del estudiante:</strong>Leydi Rubi Santiago jimenez</p>
+      <p><strong>Año:</strong> 15/07/2026</p>
+      <p><strong>Asignatura:</strong> Programación Web</p>
+      <p><strong>Contacto:</strong> <a href="mailto:tucorreo@ejemplo.com">L22230696@minatitlan.tecnm.mx</a></p>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 SonoRitmo — Proyecto escolar</p>
+</footer>
+
+<script src="scrip.js"></script>
+</body>
+</html>
